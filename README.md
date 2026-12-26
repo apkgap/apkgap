@@ -2,7 +2,8 @@
 
 # Akegapol Pinyopun (`apkgap`)
 
-WordPress Developer since 2018 (8 years) · Always enjoy learning new things.
+WordPress Developer since 2018 (8 years) · Learning Go, Next.js & TypeScript  
+Always enjoy learning new things.
 
 </div>
 
