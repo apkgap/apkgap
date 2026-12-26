@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Gap (`apkgap`) 👋
+# Gap (`apkgap`)
 
-**Full-Stack Developer** · Building fast web apps, dashboards, POS systems & WordPress solutions.
+WordPress Developer · Always enjoy learning new things.
 
 </div>
 
