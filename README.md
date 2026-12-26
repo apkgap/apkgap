@@ -4,9 +4,6 @@
 
 **Full-Stack Developer** · Building fast web apps, dashboards, POS systems & WordPress solutions.
 
-[![GitHub followers](https://img.shields.io/github/followers/apkgap?style=for-the-badge&color=7aa2f7&labelColor=1a1b27)](https://github.com/apkgap?tab=followers)
-[![Profile Views](https://komarev.com/ghpvc/?username=apkgap&style=for-the-badge&color=bb9af7&labelColor=1a1b27)](https://github.com/apkgap)
-
 </div>
 
 ---
