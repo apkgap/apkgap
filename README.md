@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/skeleton-moonwalk-banner.gif" alt="Pixel skeleton doing the moonwalk" width="640" />
+
 # Akegapol Pinyopun (`apkgap`)
 
 WordPress Developer since June 2018 (8 years) · Learning Go, Next.js & TypeScript  
