@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/skeleton-moonwalk-banner.gif" alt="Pixel skeleton doing the moonwalk" width="640" />
+<img src="./assets/skeleton-moonwalk-banner.gif" alt="Pixel skeleton doing the moonwalk" width="360" />
 
 # Akegapol Pinyopun (`apkgap`)
 
